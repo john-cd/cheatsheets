@@ -51,7 +51,7 @@ jobs:
       # installer path to recompiling development tools on every fresh runner.
       - name: Install Just
         # taiki-e/install-action v2.87.30
-        uses: taiki-e/install-action@75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f
+        uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83
         with:
           tool: just@1.59.0
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -118,7 +118,7 @@ jobs:
       # installer path to recompiling development tools on every fresh runner.
       - name: Install Just
         # taiki-e/install-action v2.87.30
-        uses: taiki-e/install-action@75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f
+        uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83
         with:
           tool: just@1.59.0
       # Keep the checkout token available so ghp-import can push gh-pages.
