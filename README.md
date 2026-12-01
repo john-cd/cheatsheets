@@ -24,7 +24,9 @@ publication.
 [Dev Container](https://code.visualstudio.com/docs/devcontainers/containers)
 file and associated [Docker Compose](https://docs.docker.com/compose/) and
 [Dockerfile](https://docs.docker.com/reference/dockerfile/) setup.
-`github/workflows` contains the GitHub Action continuous deployment workflow.
+`.github/workflows` contains the CI and deployment workflow. CI runs Markdown
+lint once, builds the site, and archives the validated output. The deployment job
+publishes that archive to `gh-pages`.
 
 ## Contributing
 

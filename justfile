@@ -37,8 +37,8 @@ test: _python-prepare
     uv --directory {{quote(py_project_dir)}} run --locked python -m unittest discover -s tests -p "test_*.py"
 
 # Build the MkDocs site in the configured external output directory.
-docs: _python-prepare
-    uv --directory {{quote(py_project_dir)}} run --locked mkdocs build --site-dir {{quote(MKDOCS_SITE_DIR)}}
+docs site_dir=MKDOCS_SITE_DIR: _python-prepare
+    uv --directory {{quote(py_project_dir)}} run --locked mkdocs build --site-dir {{quote(site_dir)}}
 
 # Serve the MkDocs site locally with live reloading.
 serve: _python-prepare
