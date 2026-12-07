@@ -91,3 +91,7 @@ Acceptance: a current-version trial records the migration decision and open comp
 Validation on 2026-11-12: `uv lock --check`, `uv sync --locked`, Ruff format/lint, 21 Python tests, 4 Node tests, `dprint check`, and the MkDocs build passed. `prek run --all-files` passed its built-in hooks, Markdown lint, and link check; its two Ruff hooks could not start because the repository's Just recipes could not launch the bundled Git Bash shell in this Windows sandbox (`NtCreateDirectoryObject` access denied). The equivalent Ruff checks passed directly. Hosted CI remains unavailable.
 
 Validation on 2026-11-13: `just sync`, format, Ruff lint, Markdown lint, dprint, `just docs`, `prek run --all-files` (including the external link checker), `prek validate-config prek.toml`, and actionlint passed. Python and Node test suites were not run during this maintenance pass. Hosted CI remains unavailable.
+
+## Hosted verification
+
+On `develop`, [ci](https://github.com/john-cd/cheatsheets/actions/runs/46774573879) passed at `04031f48` and [Prek checks](https://github.com/john-cd/cheatsheets/actions/runs/45502093796) passed at `d9456f52`.
