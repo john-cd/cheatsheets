@@ -72,9 +72,16 @@ wait is currently inventoried. Add a release trigger and review date when one is
 
 Problem: Dependabot does not update tool versions stored only in formatter configuration or command recipes.
 
-- [ ] Add review-only update coverage for the `markdownlint-cli2` pin; retain `just deps-upgrade` as the manual fallback for other tool pins.
+- [x] Configure review-only Dependabot coverage for the `markdownlint-cli2` pin and retain
+      `just deps-upgrade` for other tool pins.
+- [ ] Verify the first Dependabot PR that updates `markdownlint-cli2` once npm publishes a newer
+      release. On December 10, npm still reports the pinned `0.24.2` as latest. The pinned CLI step
+      passed in [develop CI](https://github.com/john-cd/cheatsheets/actions/runs/47759773909).
 
-Implementation (2026-11-21): root `package.json` owns the exact `markdownlint-cli2` version; the Just recipe passes that version to `npx`, keeping downloads in `NPM_CONFIG_CACHE` under `CODE_PACKAGES_ROOT` without installing `node_modules` into the checkout. Monthly npm Dependabot updates are configured, and the Markdown workflow watches `package.json` and runs `just markdownlint` in an independent job so a network-dependent hook cannot skip the pinned CLI check. Updates remain review-only with no auto-merge. <!-- Partial/blocked (2026-11-24): hosted `Prek checks` run #45111215681 and Dependabot npm update run [#44962740852](https://github.com/john-cd/cheatsheets/actions/runs/44962740852) passed. No markdownlint-cli2 update PR is available: npm still tags `0.24.2` as latest, published four days ago. The review-only workflow is configured but awaits a subsequent version change and its Markdown workflow run. --> `npm view markdownlint-cli2 version` returned 0.24.2. See [Dependabot version updates](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/configure-version-updates) and [markdownlint-cli2 on npm](https://www.npmjs.com/package/markdownlint-cli2).
+The root `package.json` owns the exact version, and `just markdownlint` passes that pin to `npx`
+without installing `node_modules` in the checkout. CI runs the pinned command as a separate step
+after the repository hooks. The [Dependabot npm update run](https://github.com/john-cd/cheatsheets/actions/runs/44962740852)
+passed. Updates remain review-only.
 
 Acceptance: Dependabot creates reviewable npm update PRs, the Markdown workflow runs the pinned CLI and existing checks, and updates are not auto-merged.
 

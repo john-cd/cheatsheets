@@ -27,7 +27,7 @@ Keep this file, README, contributor guidance, and configuration comments synchro
 
 ## Dependency updates
 
-Dependabot runs monthly on Monday at 6:00 a.m. Pacific with grouped minor/patch updates. The maintained roots are the Python project at `/`, Docker and Compose under `/.devcontainer`, devcontainer features at `/`, and GitHub Actions at `/`. Revisit this section and `.github/dependabot.yml` whenever a dependency root, Dockerfile, chart, or local action is added.
+Dependabot runs monthly on Monday at 6:00 a.m. Pacific with grouped minor/patch updates. The maintained roots are the Python project and npm tool pins at `/`, Docker and Compose under `/.devcontainer`, devcontainer features at `/`, and GitHub Actions at `/`. The root `package.json` pins `markdownlint-cli2` for `just markdownlint`, which CI runs as a separate step. Review npm update pull requests before merging. Revisit this section and `.github/dependabot.yml` whenever a dependency root, Dockerfile, chart, or local action is added.
 
 | Ecosystem        | Roots            |
 | ---------------- | ---------------- |
