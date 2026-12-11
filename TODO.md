@@ -47,6 +47,10 @@ Validation retry (2026-11-23): Docker Desktop 29.9.3 and WSL2 `docker-desktop` a
 
 Validation (2026-12-11): the default Docker Desktop `desktop-linux` builder (BuildKit 0.35.1) passed the Linux/amd64 shell probe and built the pinned `ci` image from `6ade75d`. MkDocs generated the site during the build. A disposable container served the homepage over container-local HTTP with status 200, the expected title, and 74,406 bytes. Python 3.15.2, uv 0.13.7, and Just 1.59.0 matched the pins. The November default-builder failure no longer reproduces. The host-forwarded HTTP request aborted, so this check covers serving inside the container.
 
+The Windows loopback retry on December 11 also passed from the same image. A fresh
+container published a Docker-assigned port on `127.0.0.1` and returned HTTP 200,
+`John's Cheatsheets`, and 74,406 bytes. The disposable container was removed.
+
 Acceptance: dependency roots have explicit coverage/dispositions, pins and build contexts agree,
 and hosted/container behavior has logs. Local evidence: Compose base/override/CI configuration validated;
 Python 3.15.2 and Docker CLI 29.9.3 run in the container; `just check` passes all 18 tests,
