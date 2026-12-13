@@ -108,3 +108,6 @@ Validation on 2026-11-13: `just sync`, format, Ruff lint, Markdown lint, dprint,
 ## Hosted verification
 
 On `develop`, [ci](https://github.com/john-cd/cheatsheets/actions/runs/46774573879) passed at `04031f48` and [Prek checks](https://github.com/john-cd/cheatsheets/actions/runs/45502093796) passed at `d9456f52`.
+
+The [CI run at `d5b98ea`](https://github.com/john-cd/cheatsheets/actions/runs/48865791381)
+passed both validation and deployment after the Windows loopback check.
