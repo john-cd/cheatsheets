@@ -24,7 +24,7 @@ Use American spelling and LF; record evidence before marking a task complete.
 
 Problem: maintenance metadata still needs review.
 
-- [ ] Add category ownership and last-review metadata after actual review.
+- [ ] [#37](https://github.com/john-cd/cheatsheets/issues/37) Add category ownership and last-review metadata after actual review.
 
 Acceptance: category ownership and review dates reflect actual human review.
 
@@ -68,7 +68,7 @@ and navigation/cross-links; distinguish proposals from published content.
 
 ## Repository maintenance
 
-- [ ] Review candidate temporary/LLM files by ownership/history before cleanup. <!-- Partial (2026-11-22): the 12 archived `trash/` pages and 49 `.orig` snapshots are all tracked and have commit history; Git reports no untracked files. Their tracked history and review markers do not establish that they are disposable, so retain them pending an owner decision. -->
+- [ ] [#37](https://github.com/john-cd/cheatsheets/issues/37) Review candidate temporary/LLM files by ownership/history before cleanup. <!-- Partial (2026-11-22): the 12 archived `trash/` pages and 49 `.orig` snapshots are all tracked and have commit history; Git reports no untracked files. Their tracked history and review markers do not establish that they are disposable, so retain them pending an owner decision. -->
 
 Acceptance: every cleanup target has a recorded disposition and no unrelated work is lost.
 Human/account/host blockers belong here with their concrete prerequisites; no upstream-release
@@ -80,7 +80,7 @@ Problem: Dependabot does not update tool versions stored only in formatter confi
 
 - [x] Configure review-only Dependabot coverage for the `markdownlint-cli2` pin and retain
       `just deps-upgrade` for other tool pins.
-- [ ] Verify the first Dependabot PR that updates `markdownlint-cli2` once npm publishes a newer
+- [ ] [#38](https://github.com/john-cd/cheatsheets/issues/38) Verify the first Dependabot PR that updates `markdownlint-cli2` once npm publishes a newer
       release. On December 10, npm still reports the pinned `0.24.2` as latest. The pinned CLI step
       passed in [develop CI](https://github.com/john-cd/cheatsheets/actions/runs/47759773909).
 
