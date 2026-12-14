@@ -78,8 +78,6 @@ wait is currently inventoried. Add a release trigger and review date when one is
 
 Problem: Dependabot does not update tool versions stored only in formatter configuration or command recipes.
 
-- [x] Configure review-only Dependabot coverage for the `markdownlint-cli2` pin and retain
-      `just deps-upgrade` for other tool pins.
 - [ ] [#38](https://github.com/john-cd/cheatsheets/issues/38) Verify the first Dependabot PR that updates `markdownlint-cli2` once npm publishes a newer
       release. On December 10, npm still reports the pinned `0.24.2` as latest. The pinned CLI step
       passed in [develop CI](https://github.com/john-cd/cheatsheets/actions/runs/47759773909).
