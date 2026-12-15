@@ -14,7 +14,7 @@ tags: data
 
 [Visualizing MNIST- An Exploration of Dimensionality Reduction - colah's blog](https://colah.github.io/posts/2014-10-Visualizing-MNIST/)
 
-[Seven Techniques for Dimensionality Reduction: Missing Values, Low Variance Filter, High Correlation Filter, PCA, Random Forests, Backward Feature Elimination, and Forward Feature Construction](https://files.knime.com/sites/default/files/inline-images/knime_seventechniquesdatadimreduction.pdf)
+Silipo, Adae, Hart, and Berthold (2014). _Seven Techniques for Dimensionality Reduction: Missing Values, Low Variance Filter, High Correlation Filter, PCA, Random Forests, Backward Feature Elimination, and Forward Feature Construction_. KNIME.
 
 ## Example
 
