@@ -6,7 +6,7 @@
 
 ## Ready and blocked work
 
-Snapshot: November 23, 2026. GitHub Issues is enabled and has no open issues; this file tracks repository tasks, with links to local sections.
+The remaining work depends on [owner review](https://github.com/john-cd/cheatsheets/issues/37) and the [first markdownlint-cli2 update](https://github.com/john-cd/cheatsheets/issues/38).
 
 ### Blocked
 
@@ -17,7 +17,6 @@ Snapshot: November 23, 2026. GitHub Issues is enabled and has no open issues; th
 
 <!-- recommended-issue-order:end -->
 
-GitHub Issues is enabled, with zero open issues on 2026-11-22. This file is the authoritative task backlog.
 Use American spelling and LF; record evidence before marking a task complete.
 
 ## P1: documentation quality
@@ -79,7 +78,7 @@ wait is currently inventoried. Add a release trigger and review date when one is
 Problem: Dependabot does not update tool versions stored only in formatter configuration or command recipes.
 
 - [ ] [#38](https://github.com/john-cd/cheatsheets/issues/38) Verify the first Dependabot PR that updates `markdownlint-cli2` once npm publishes a newer
-      release. On December 10, npm still reports the pinned `0.24.2` as latest. The pinned CLI step
+      release. On December 15, npm still reports the pinned `0.24.2` as latest. The pinned CLI step
       passed in [develop CI](https://github.com/john-cd/cheatsheets/actions/runs/47759773909).
 
 The root `package.json` owns the exact version, and `just markdownlint` passes that pin to `npx`
