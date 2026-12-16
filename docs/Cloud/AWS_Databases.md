@@ -29,4 +29,4 @@ SELECT COUNT(DISTINCT field2) FROM table1
 ## EMR
 
 - [EMR FAQs](https://aws.amazon.com/emr/faqs/)
-- [Extract, Transform, and Load (ETL) Data with Amazon EMR](https://docs.aws.amazon.com/ElasticMapReduce/latest/DeveloperGuide/emr-etl.html) <!-- TODO: Verify if this specific AWS Developer Guide link is still active. -->
+- [Extract, Transform, Load (ETL) on Amazon EMR](https://docs.aws.amazon.com/whitepapers/latest/amazon-emr-migration-guide/etl-orchestration.html)
