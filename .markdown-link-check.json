@@ -12,6 +12,12 @@
     },
     {
       "pattern": "^https?://www\\.linkedin\\.com"
+    },
+    {
+      "pattern": "^https://scastie\\.scala-lang\\.org"
+    },
+    {
+      "pattern": "^https://hevodata\\.com"
     }
   ]
 }
